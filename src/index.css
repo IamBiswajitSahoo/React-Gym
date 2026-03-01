@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 @import "tailwindcss";
 
@@ -85,4 +85,15 @@ body,
     width: 100%;
     font-family: "DM Mono", monospace;
     @apply text-orange-900;
+}
+
+p,
+span,
+.text-xs,
+.text-sm,
+.text-md, 
+.text-base,
+.text-lg {
+  font-family: "Montserrat", sans-serif;
+  @apply text-orange-900;
 }

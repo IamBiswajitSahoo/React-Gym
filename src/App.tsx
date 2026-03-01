@@ -1,5 +1,6 @@
-import Navbar from '@/scenes/navbar';
 import { useEffect, useState } from 'react';
+import Navbar from '@/scenes/navbar';
+import Home from '@/scenes/home';
 import { PageType } from './shared/types';
 
 function App() {
@@ -35,6 +36,7 @@ function App() {
   return (
     <div className=" app bg-orange-100">
       <Navbar isTopOfPage={isTopOfPage} selectedPage={selectedPage} setSelectedPage={setSelectedPage}/>
+      <Home id={"home"} setSelectedPage={setSelectedPage}/>
     </div>
   )
 }

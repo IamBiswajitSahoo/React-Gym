@@ -13,7 +13,7 @@ const Link = ({page, selectedPage, setSelectedPage}: Props) => {
     
     return (
         <AnchorLink
-            className={`${selectedPage === lowerCasePage ? 'text-amber-950' : ''} transition duration-100 hover:text-amber-400`}
+            className={`${selectedPage === lowerCasePage ? 'font-semibold text-red-500' : ''} transition duration-100 hover:text-red-400`}
             href={`#${lowerCasePage}`}
             onClick={() => setSelectedPage(lowerCasePage)}
         >
